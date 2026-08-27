@@ -1,0 +1,12 @@
+instalar angular global: 
+npm install -g @angular/cli@19.0.2
+
+criar projeto:
+ng new nomeProjeto
+
+rodar projeto:
+ng serve --open
+
+criar componente por cli:
+ng generate component nome do componente
+
