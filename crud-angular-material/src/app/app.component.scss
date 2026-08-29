@@ -1,3 +1,12 @@
 .spacer {
     flex: 1 1 auto;
 }
+
+.menu-link {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 20px;
+}
